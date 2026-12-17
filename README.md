@@ -15,7 +15,7 @@ T50070 | Björn Sobol
 
 T50079 | König Sadat Ahmad 
 
-Siam stinkt
+
 
 T50062|Felix
 
