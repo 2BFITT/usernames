@@ -7,7 +7,7 @@ T50097 | Siam Rahman
 
 T50044 | Jonas Kern
 
-T50080 | Karim Girejev
+T50080 | Karim Girejev dummer fettsack
 
 T40064 | Alen Jelcin
 
