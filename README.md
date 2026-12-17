@@ -23,4 +23,4 @@ T50047 | Batuhan Urtekin
 
 T50048 | Ercan Uygur
 
-T40070 / Dominik
+T40070 | Dominik
