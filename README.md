@@ -1,7 +1,7 @@
 # usernames
 gibt hier eure Numemr (Txxxxx | Name) ein
 
-T50060 Muhammet Cetinkaya
+T50060 Muhammet Cetinkaya Schwuchtel
 
 T50097 | Siam Rahman
 
@@ -13,4 +13,4 @@ T40064 | Alen Jelcin
 
 T50070 | Björn Sobol
 
-T50079 | König Sadat Ahmad YARRAM
+T50079 | König Sadat Ahmad 
